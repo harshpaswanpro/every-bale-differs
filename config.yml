@@ -1,0 +1,22 @@
+# Everything here is made up, using ordinary textbook ranges. I had no company data.
+crops:                      # % of dry weight, and % moisture as delivered: [average, spread]
+  Bagasse:     {lignin: [21, 1.6], xylan: [25, 1.5], cellulose: [43, 1.8], ash: [4, 1.2], moisture: [46, 5], speed: 1.12}
+  Rice straw:  {lignin: [14, 1.4], xylan: [22, 1.5], cellulose: [37, 1.8], ash: [14, 2.5], moisture: [17, 6], speed: 1.0}
+  Wheat straw: {lignin: [18, 1.5], xylan: [24, 1.5], cellulose: [39, 1.8], ash: [7, 1.8], moisture: [14, 5], speed: 0.92}
+variation: 1.0              # 1 = the spreads above; 1.5 = bales differ more
+wet_slows: 0.016            # each extra % of moisture slows the cook by about this share
+ash_slows: 0.045            # each extra % of ash uses up chemical and slows it by about this share
+hidden: 0.10                # difference between bales that no quick test can see
+temperature: 140            # degrees C
+heat_up: 30                 # minutes
+rate: {lignin: 0.0185, xylan: 0.021, spoil: 0.0030, cellulose: 0.00045}   # per minute at 140 C
+energy: {lignin: 90, xylan: 90, spoil: 115, cellulose: 130}               # kJ/mol
+target: 5.0                 # % lignin wanted in the fibre
+band: 1.0                   # in grade if within this many points of the target
+test_error: {moisture: 1.5, ash: 0.8, lignin: 0.7}     # quick test before the cook, in points
+sample_at: 60               # minutes after the cook reaches temperature
+lab_minutes: 15             # the cook goes on while the lab works
+sample_error: 0.05          # share
+trust: 0.8                  # weight of the sample against the quick test
+train: 150                  # earlier loads used to learn from
+loads: 400                  # new loads used to compare
