@@ -4,7 +4,11 @@ Crop residue such as rice straw or bagasse can be cooked to split it into fibre,
 
 **[Open the plant](https://harshpaswanpro.github.io/every-bale-differs/)**
 
-![A glass vessel with a giant bundle of straw fibres, brown lignin and green xylan between them, bales on the left and three product tanks on the right.](assets/cook.png)
+![A bright pilot hall beside straw fields: a glass vessel full of dark liquor and pale fibres, with a timer dial and a stop button.](assets/cook.jpg)
+
+You cook five bales. Push a probe into the straw, start the vessel, watch the liquor turn dark, send one sample to the lab, and press stop. Then see what came out on the dish.
+
+![The bench with the first forty loads: pale fibre is in grade, brown was stopped too soon, grey too late.](assets/bench.jpg)
 
 ## What it found
 
@@ -29,7 +33,7 @@ Crop residue such as rice straw or bagasse can be cooked to split it into fibre,
 - `src/cook/model.py` lets lignin, xylan and cellulose leave the fibre with first-order kinetics. Speeds follow the Arrhenius equation and differ from load to load. Dissolved xylan slowly spoils.
 - The quick test reads moisture, ash and lignin with some error. A linear regression, trained on 150 earlier loads, turns the readings into a speed and then into a cooking time.
 - The sample gives the lignin in the fibre part-way through. The model works out which speed explains it, combines that with the quick test and corrects the time.
-- `web/` runs the same model in the browser. A test checks that it matches Python.
+- `web/` runs the same model in the browser, in a 3D pilot hall made in code with three.js (`lab.js`). A test checks that it matches Python.
 
 ```
 pip install -e ".[dev]"
