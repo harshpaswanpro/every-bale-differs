@@ -49,3 +49,5 @@ All loads, speeds and test errors are simulated from ordinary textbook ranges (`
 The model has one vessel at 140 °C with perfect mixing. It leaves out silica, chemical recovery, and the washing and upgrading steps after the cook. Sampling a hot vessel also needs safe equipment, which is not costed here.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
