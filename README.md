@@ -1,5 +1,7 @@
 # Every bale differs
 
+> **When should a straw cook stop, if no two bales are the same?** One fixed time gets 42% of loads in grade. A quick test and one sample get 93%.
+
 Crop residue such as rice straw or bagasse can be cooked to split it into fibre, xylan and lignin. Stop too soon and lignin stays in the fibre. Cook too long and the xylan spoils. Wet or ash-rich bales cook slower, so one recipe cannot suit them all. This project compares four ways to choose the cooking time, and lets you stop the cook yourself.
 
 **[Open the plant](https://harshpaswanpro.github.io/every-bale-differs/)**
